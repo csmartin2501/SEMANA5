@@ -1,0 +1,66 @@
+# --- Android / Gradle ---
+*.iml
+.gradle/
+build/
+local.properties
+/.idea/caches
+/.idea/libraries
+/.idea/modules.xml
+/.idea/workspace.xml
+/.idea/navEditor.xml
+/.idea/assetWizardSettings.xml
+
+# --- IntelliJ IDEA / Android Studio ---
+.idea/*
+!.idea/codeStyles
+!.idea/runConfigurations
+
+# --- Signatures / Keys ---
+*.jks
+*.keystore
+signing.properties
+
+# --- Android generated files ---
+captures/
+output.json
+*.apk
+*.ap_
+*.aab
+
+# --- NDK / CMake ---
+obj/
+.externalNativeBuild/
+.cxx/
+
+# --- Log / Temp ---
+*.log
+*.tmp
+*.temp
+*.swp
+
+# --- OS-specific ---
+.DS_Store
+Thumbs.db
+
+# --- Gradle Wrapper ---
+!gradle/wrapper/gradle-wrapper.jar
+gradle/wrapper/gradle-wrapper.properties
+
+# --- Kotlin / Java ---
+*.class
+*.dex
+*.jar
+*.war
+*.ear
+
+# --- JetBrains cache ---
+.idea
+*.ipr
+*.iws
+
+# --- Android Studio Profiling ---
+*.hprof
+
+# --- Android Studio Generated ---
+.navigation/
+*.hprof
